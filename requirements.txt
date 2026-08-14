@@ -1,0 +1,6 @@
+pdfplumber
+pypdf
+reportlab
+matplotlib
+pillow
+pytest

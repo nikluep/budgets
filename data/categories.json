@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Einkommen",
+    "keywords": [
+      "gehalt"
+    ]
+  },
+  {
+    "name": "Auto",
+    "keywords": [
+      "tankstelle",
+      "huk"
+    ]
+  },
+  {
+    "name": "Transport",
+    "keywords": [
+      "uestra",
+      "db"
+    ]
+  },
+  {
+    "name": "Einkaufen",
+    "keywords": [
+      "rewe",
+      "lidl",
+      "aldi",
+      "netto",
+      "edeka",
+      "combi",
+      "kaufland",
+      "apotheke",
+      "apo",
+      "wolt",
+      "lieferando"
+    ]
+  },
+  {
+    "name": "Ignoriert",
+    "keywords": [
+      "vodafone",
+      "ewe",
+    ],
+    "excluded": "true"
+  },
+  {
+    "name": "Urlaub",
+    "keywords": [
+      "tui"
+    ]
+  },
+  {
+    "name": "Wohnen",
+    "keywords": [
+      "ikea"
+    ]
+  },
+  {
+    "name": "Sonstiges",
+    "keywords": []
+  }
+]
